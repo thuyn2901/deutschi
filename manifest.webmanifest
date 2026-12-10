@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Deutschi – Learn German A1 to C1",
+  "short_name": "Deutschi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e8eef8",
+  "theme_color": "#e8eef8",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
